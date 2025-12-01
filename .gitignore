@@ -58,3 +58,16 @@ build/
 
 # Java
 *.class
+# Maven build folder
+target/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Allure
+allure-results/
+allure-report/
+
+# Mac OS
+.DS_Store
