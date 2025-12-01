@@ -37,3 +37,24 @@ build/
 
 ### Mac OS ###
 .DS_Store
+# Maven target directory
+/target/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS specific files
+.DS_Store
+
+# Logs
+*.log
+
+# Allure result files (არ უნდა აიტვირთოს)
+/allure-results/
+/allure-report/
+
+# Java
+*.class
